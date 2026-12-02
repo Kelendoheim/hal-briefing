@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env*
+!.env.example
+*.log
+*.sqlite*
+briefings/
+dashboard/site/data/
+secrets/
+credentials/
+node_modules/

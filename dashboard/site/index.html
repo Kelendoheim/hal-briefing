@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HAL // Signal Matrix</title>
+    <meta http-equiv="refresh" content="900">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="scanlines"></div>
+    <div class="grid"></div>
+
+    <header class="masthead panel glow-cyan">
+      <div class="topline">
+        <span class="blink">● LIVE</span>
+        <span id="generatedAt">waiting for uplink...</span>
+        <span class="badge magenta">BEST VIEWED WITH NEON BLOOD</span>
+      </div>
+      <h1>HAL // SIGNAL MATRIX</h1>
+      <marquee behavior="scroll" direction="left" scrollamount="5" id="marquee">ingesting overnight cyber / ai / video telemetry...</marquee>
+      <p class="subhead">Daily threat-and-tooling briefing for Dane. Cyberpunk bones, web-1.5 soul.</p>
+      <nav class="quicknav">
+        <a href="#hero">hero signal</a>
+        <a href="#top-news">top news</a>
+        <a href="#discoveries">beyond feeds</a>
+        <a href="#repo-radar">repo radar</a>
+        <a href="#security">security</a>
+        <a href="#ai">ai</a>
+        <a href="#videos">videos</a>
+        <a href="#history">history</a>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section id="hero" class="panel hero glow-magenta">
+        <div class="hero-copy">
+          <div class="eyebrow">TOP SIGNAL</div>
+          <h2 id="heroHeadline">Awaiting intelligence packet...</h2>
+          <p id="heroDek">No briefing payload loaded yet.</p>
+          <a id="heroLink" href="#" target="_blank" rel="noopener">open source dossier ↗</a>
+        </div>
+        <div class="hero-score-wrap">
+          <div class="hero-score-label">signal score</div>
+          <div class="hero-score" id="heroScore">--</div>
+        </div>
+      </section>
+
+      <section class="stats-row">
+        <div class="panel stat glow-cyan">
+          <div class="stat-label">news reviewed</div>
+          <div class="stat-value" id="statNews">0</div>
+        </div>
+        <div class="panel stat glow-magenta">
+          <div class="stat-label">videos scanned</div>
+          <div class="stat-value" id="statVideos">0</div>
+        </div>
+        <div class="panel stat glow-lime">
+          <div class="stat-label">must-read</div>
+          <div class="stat-value" id="statMustRead">0</div>
+        </div>
+        <div class="panel stat glow-amber">
+          <div class="stat-label">watchworthy</div>
+          <div class="stat-value" id="statWatchworthy">0</div>
+        </div>
+      </section>
+
+      <section class="triple">
+        <section id="top-news" class="panel column glow-cyan">
+          <h3>top news</h3>
+          <div class="list" id="topNews"></div>
+        </section>
+        <section id="security" class="panel column glow-lime">
+          <h3>security lane</h3>
+          <div class="list" id="securityList"></div>
+        </section>
+        <section id="ai" class="panel column glow-magenta">
+          <h3>ai lane</h3>
+          <div class="list" id="aiList"></div>
+        </section>
+      </section>
+
+      <section class="double">
+        <section id="discoveries" class="panel column glow-magenta">
+          <h3>beyond the feeds</h3>
+          <div class="list" id="discoveryList"></div>
+        </section>
+        <section id="repo-radar" class="panel column glow-amber">
+          <h3>repo &amp; release radar</h3>
+          <div class="list" id="repoRadarList"></div>
+        </section>
+      </section>
+
+      <section class="double">
+        <section id="videos" class="panel column glow-amber">
+          <h3>video watchlist</h3>
+          <div class="list" id="videoList"></div>
+        </section>
+        <section class="panel column glow-cyan">
+          <h3>matrix diagnostics</h3>
+          <div class="mini-block">
+            <div class="mini-title">topic spread</div>
+            <div id="topicCounts" class="tag-cloud"></div>
+          </div>
+          <div class="mini-block">
+            <div class="mini-title">source density</div>
+            <div id="sourceCounts" class="tag-cloud"></div>
+          </div>
+          <div class="mini-block">
+            <div class="mini-title">briefing notes</div>
+            <ul id="notesList" class="notes"></ul>
+          </div>
+        </section>
+      </section>
+
+      <section id="history" class="panel glow-magenta">
+        <h3>archive / previous packets</h3>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer panel glow-cyan">
+      <div>Halcyon telemetry deck // static uplink // auto-refreshes data every few minutes</div>
+      <div class="micro">No ads. No sludge. Just distilled signal and tasteful neon.</div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
